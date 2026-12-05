@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/MendSetup/BundledPreparation.cs" Link="BundledPreparation.cs" />
+    <Compile Include="../../src/MendSetup/Deployment.cs" Link="Deployment.cs" />
+    <EmbeddedResource Include="../../src/MendSetup/Payload/MendAntivirus.exe.gz"
+      LogicalName="MendSetup.Payload.MendAntivirus.exe.gz" />
+  </ItemGroup>
+</Project>

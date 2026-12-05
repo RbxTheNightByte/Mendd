@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <ApplicationIcon Condition="Exists('../MendCore/Assets/mend-shield.ico')">../MendCore/Assets/mend-shield.ico</ApplicationIcon>
+    <AssemblyName>MendAntivirusSetup</AssemblyName>
+    <Version>1.67.67</Version>
+    <Description>Mend Antivirus setup</Description>
+    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../MendCore/MendCore.csproj" />
+    <PackageReference Include="Avalonia.Desktop" Version="$(AvaloniaVersion)" />
+    <EmbeddedResource Include="Payload/MendAntivirus.exe.gz" Condition="Exists('Payload/MendAntivirus.exe.gz')" LogicalName="MendSetup.Payload.MendAntivirus.exe.gz" />
+  </ItemGroup>
+</Project>

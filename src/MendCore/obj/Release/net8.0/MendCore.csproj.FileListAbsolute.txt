@@ -1,0 +1,12 @@
+C:\Users\rbgamestt\Desktop\Antivirus\src\MendCore\bin\Release\net8.0\MendCore.deps.json
+C:\Users\rbgamestt\Desktop\Antivirus\src\MendCore\bin\Release\net8.0\MendCore.dll
+C:\Users\rbgamestt\Desktop\Antivirus\src\MendCore\obj\Release\net8.0\MendCore.csproj.AssemblyReference.cache
+C:\Users\rbgamestt\Desktop\Antivirus\src\MendCore\obj\Release\net8.0\Avalonia\Resources.Inputs.cache
+C:\Users\rbgamestt\Desktop\Antivirus\src\MendCore\obj\Release\net8.0\Avalonia\resources
+C:\Users\rbgamestt\Desktop\Antivirus\src\MendCore\obj\Release\net8.0\MendCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rbgamestt\Desktop\Antivirus\src\MendCore\obj\Release\net8.0\MendCore.AssemblyInfoInputs.cache
+C:\Users\rbgamestt\Desktop\Antivirus\src\MendCore\obj\Release\net8.0\MendCore.AssemblyInfo.cs
+C:\Users\rbgamestt\Desktop\Antivirus\src\MendCore\obj\Release\net8.0\MendCore.csproj.CoreCompileInputs.cache
+C:\Users\rbgamestt\Desktop\Antivirus\src\MendCore\obj\Release\net8.0\MendCore.dll
+C:\Users\rbgamestt\Desktop\Antivirus\src\MendCore\obj\Release\net8.0\refint\MendCore.dll
+C:\Users\rbgamestt\Desktop\Antivirus\src\MendCore\obj\Release\net8.0\ref\MendCore.dll

@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MendCore", "MendCore\MendCore.csproj", "{43AFD6B0-56D1-49EC-B9C6-5D34271B78E9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MendAntivirus", "MendAntivirus\MendAntivirus.csproj", "{E566C4D3-100D-4012-9EA1-B333C9C339E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MendSetup", "MendSetup\MendSetup.csproj", "{A3A3937D-B93B-4679-AB3D-4D70771188EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MendPreview", "MendPreview\MendPreview.csproj", "{771448EA-3702-4BE5-9C16-030400DF2CD6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{43AFD6B0-56D1-49EC-B9C6-5D34271B78E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43AFD6B0-56D1-49EC-B9C6-5D34271B78E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43AFD6B0-56D1-49EC-B9C6-5D34271B78E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43AFD6B0-56D1-49EC-B9C6-5D34271B78E9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E566C4D3-100D-4012-9EA1-B333C9C339E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E566C4D3-100D-4012-9EA1-B333C9C339E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E566C4D3-100D-4012-9EA1-B333C9C339E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E566C4D3-100D-4012-9EA1-B333C9C339E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3A3937D-B93B-4679-AB3D-4D70771188EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3A3937D-B93B-4679-AB3D-4D70771188EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3A3937D-B93B-4679-AB3D-4D70771188EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3A3937D-B93B-4679-AB3D-4D70771188EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{771448EA-3702-4BE5-9C16-030400DF2CD6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{771448EA-3702-4BE5-9C16-030400DF2CD6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{771448EA-3702-4BE5-9C16-030400DF2CD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{771448EA-3702-4BE5-9C16-030400DF2CD6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
